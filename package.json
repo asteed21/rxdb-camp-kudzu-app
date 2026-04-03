@@ -10,7 +10,7 @@
     "pouchdb-adapter-http": "7.0.0",
     "pouchdb-adapter-idb": "7.0.0",
     "pouchdb-replication": "7.0.0",
-    "rxdb": "^8.2.1"
+    "rxdb": "^8.9.0"
   },
   "scripts": {
     "start": "react-scripts start",
